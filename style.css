@@ -1,0 +1,203 @@
+/* 🔹 Importar la fuente Oxanium desde Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Oxanium:wght@300;400;600;700&display=swap');
+
+body{
+  background-color: black;
+  background-image: url("fotos/Fondo.png");
+  background-attachment: fixed;
+  font-family: 'Oxanium', sans-serif; /* 🔹 Aplica Oxanium al texto */
+}
+
+main{
+  display: grid;
+  grid-template-columns: 300px 2fr 1fr; /* TAB | CONTENIDO | SIDEBAR */
+  gap: 2rem;
+  padding: 2rem;
+  align-items: start;
+}
+
+.menu-tab {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  overflow: hidden;
+  max-width: 100%;
+}
+.tab-base{
+  position: absolute;
+  max-width: 100%;
+  width: 80%;
+  left: 0;
+}
+.tab-base img{
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  display: block;
+}
+.contenido{
+  grid-column: 2;
+  position: relative;
+  z-index: 3;            /* 🔹 encima del tab */
+  transform: translateX(-200px); /* 🔹 movelo lo que quieras (hacia la izquierda) */
+  transition: transform 0.3s ease;
+  margin-top: 70px;
+  color: white;
+}
+#inicio{
+  position: relative;
+  overflow: hidden;
+  max-width: 1500px;
+  width: 100%;
+  padding-bottom: 50px;
+  padding-top: 200px;
+}
+#inicio img{
+  width: 100%;
+  max-width: 1500px;
+  height: 500px;
+  display: block;
+}
+
+#inicio .overlay-texto{
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+  padding-top: 250px;
+  padding-right: 40px;
+  padding-left: 40px;
+  pointer-events: auto;
+}
+.overlay-texto p{
+  font-size: 20px;
+}
+#avistamientos {
+  position: relative;
+  overflow: hidden;
+  max-width: 1500px;
+  width: 100%;
+  padding-bottom: 50px;
+}
+#avistamientos .overlay-texto2{
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  text-align: left;
+  padding: 40px 100px;
+  pointer-events: auto;
+}
+.overlay-texto2 p{
+  font-size: 20px;
+}
+.infofoto, .infofoto2{
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  margin-bottom: 24px;
+}
+
+.infofoto img{
+  max-width: 200px;
+  height: auto;
+  border-radius: 8px;
+}
+.infofoto2 img{
+  max-width: 200px;
+  height: auto;
+  border-radius: 8px;
+}
+.infofoto2 {
+  flex-direction: row-reverse; 
+}
+.infofoto2 p{
+  text-align: right;
+}
+#testimonios{
+  position: relative;
+  overflow: hidden;
+  padding-bottom: 50px;
+}
+#testimonios .contenedor-test{
+  width: 100%;
+  max-width: 1500px;
+  height: auto;
+  display: block;
+}
+.overlay-texto3{
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  padding: 40px 100px;
+  color: white;
+  overflow: hidden;
+}
+.overlay-texto3 p{
+  font-size: 20px;
+}
+.carrusel {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+  margin-top: 20px;
+  overflow-x: auto;
+  max-width: 1300px;
+}
+
+
+.slide {
+  position: relative;
+  width: 550px; 
+  height: 300px; 
+}
+.slide .tarjeta {
+  object-fit: cover;
+  border-radius: 12px;
+  display: block;
+}
+
+.slide p {
+  position: absolute;
+  top: 0;
+  left: 0;
+  padding: 12px;
+  font-size: 0.85rem;
+  z-index: 2;
+  color: white;
+}
+
+#ubicaciones{
+  position: relative;
+  overflow: hidden;
+}
+#ubicaciones img{
+  width: clamp(320px, 90vw,1500px);
+  height: 40vw;
+}
+#ubicaciones .overlay-texto4{
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  text-align: left;
+  padding: 40px 100px;
+  pointer-events: auto;
+}
+.overlay-texto4 li{
+  font-size: 20px;
+}
+
